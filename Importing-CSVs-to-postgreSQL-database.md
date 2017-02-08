@@ -1,6 +1,6 @@
 # Importing CSVs to postgreSQL database
 
-All the CSVs for this project are in a Google Drive folder called "fairPlay_models_data.zip."
+All the CSVs for this project are in a Google Drive folder called "FAIRPLAY_csv_data.zip" and is organized by model/table.
 
 From the command line (CLI), get into your postgres database by doing the following
 
