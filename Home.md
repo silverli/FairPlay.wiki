@@ -1,1 +1,1 @@
-# Welcome to the FairPlay Page of Contents
+# Welcome to the FairPlay Hackathon!
