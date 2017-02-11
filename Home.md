@@ -1,3 +1,3 @@
 # Welcome to the FairPlay Hackathon!
 
-https://github.com/silverli/FairPlay/wiki/Functional-Requirements
+[Functional Requirements for the project](https://github.com/silverli/FairPlay/wiki/Functional-Requirements)
