@@ -7,3 +7,5 @@ Calculates and displays key metrics for the selected school:
 - Number of countable opportunities if cheerleading is a competitive sport at the school. 
 
 Displays information for the school for multiple years
+
+# Comparison View and Rank Orders
