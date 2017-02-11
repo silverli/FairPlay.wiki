@@ -1,6 +1,6 @@
-Enrollment
-How many full-time students are enrolled in the school?
-How many students are female?
+# Enrollment
+- How many full-time students are enrolled in the school?
+- How many students are female?
 How many students are male?
 Divide the number of female students by total students (%)
 Divide the number of male students by total students (%)
