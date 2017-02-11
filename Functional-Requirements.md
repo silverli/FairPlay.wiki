@@ -15,3 +15,6 @@ Allows the user to compare an individual school with all schools of that type (h
 Displays information for multiple year
 
 ## Rank Order
+Allows users to sort all schools of a type (middle schools/high schools) in rank order by the size of their Title IX gap by county and statewide
+
+Displays rank order for multiple years
