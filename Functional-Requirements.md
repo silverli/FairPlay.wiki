@@ -9,3 +9,9 @@ Calculates and displays key metrics for the selected school:
 Displays information for the school for multiple years
 
 # Comparison View and Rank Orders
+## Comparison
+Allows the user to compare an individual school with all schools of that type (high schools or middle schools) in the county, and also for all schools of that type (high schools or middle schools) statewide
+
+Displays information for multiple year
+
+## Rank Order
