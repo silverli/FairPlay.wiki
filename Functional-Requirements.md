@@ -1,4 +1,4 @@
-# SCHOOL VIEW
+# School View
 Allows the user to select an individual school (e.g., alphabetically and via search)
 Calculates and displays key metrics for the selected school: 
 - Total enrollment and the number and percentage of students by gender;
