@@ -1,5 +1,3 @@
-# Brainstorm Ideas
-
 * Data on ethnicity --> Add link for "Right to know form if data missing"
 
 ###Letters online to
