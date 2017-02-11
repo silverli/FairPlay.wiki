@@ -1,13 +1,13 @@
 # Brainstorm Ideas
 
-##Data on ethnicity --> Add link for "Right to know form if data missing"
+###Data on ethnicity --> Add link for "Right to know form if data missing"
 
-##Letters online to
-1. Athletic data
-2. Title IX ...?
-3. School board
+###Letters online to
+* Athletic data
+* Title IX ...?
+* School board
 
-##Trending Data
-1. Size of athletic budgets
-2. Most popular vs least popular female sports, especially over time
+###Trending Data
+* Size of athletic budgets
+* Most popular vs least popular female sports, especially over time
 
